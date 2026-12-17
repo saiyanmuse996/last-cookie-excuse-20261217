@@ -6,6 +6,7 @@ LINE = (
     "gingerbread man had a name, it would be a family tragedy."
 )
 assert 1 <= len(LINE) <= 120, len(LINE)
+assert "\n" not in LINE and LINE.strip() == LINE
 
 
 def deliver() -> Path:
