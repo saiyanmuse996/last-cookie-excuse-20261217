@@ -1,9 +1,9 @@
-"""Last cookie excuse: eat him before he gets a name."""
+"""Last cookie excuse: one chip left, a warm home, a short future."""
 from pathlib import Path
 
 LINE = (
-    "He begged me to eat him before the kids named him; once the "
-    "gingerbread man had a name, it would be a family tragedy."
+    "It had one chocolate chip left and looked lonely, so I gave it "
+    "a warm home and a very short future."
 )
 assert 1 <= len(LINE) <= 120, len(LINE)
 assert "\n" not in LINE and LINE.strip() == LINE
